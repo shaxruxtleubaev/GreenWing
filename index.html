@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenWing — Qızlar ushin qayta islew hám dáramat qiliw platforması</title>
+  <style>
+    :root {
+      --bg:#f4fbf6;--card:#ffffff;--accent:#2b9348;--muted:#6b7280;
+    }
+    *{box-sizing:border-box}
+    body {
+      margin:0;
+      font-family:Inter, system-ui, sans-serif;
+      background:linear-gradient(180deg,#f4fbf6 0%, #e8f7ef 100%);
+      color:#0b1220;
+    }
+    header {
+      display:flex;align-items:center;justify-content:space-between;
+      padding:18px 24px;max-width:1100px;margin:18px auto;
+    }
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:56px;height:56px;border-radius:12px;
+      background:linear-gradient(135deg,#66bb6a,#2b9348);
+      display:flex;align-items:center;justify-content:center;
+      color:white;font-weight:700;font-size:20px
+    }
+    nav a{
+      margin-left:14px;color:var(--muted);
+      text-decoration:none;font-weight:600
+    }
+    .hero {
+      max-width:1100px;margin:0 auto;
+      background:var(--card);border-radius:16px;
+      padding:28px;display:grid;grid-template-columns:1fr 420px;
+      gap:24px;box-shadow:0 8px 30px rgba(43,147,72,0.06)
+    }
+    .hero h1{margin:0;font-size:28px;color:#063b1a}
+    .hero p{color:var(--muted);line-height:1.6}
+    .cta{display:flex;gap:12px;margin-top:14px}
+    .btn{
+      background:var(--accent);color:white;padding:10px 14px;
+      border-radius:10px;border:none;cursor:pointer;font-weight:700
+    }
+    .btn.secondary{
+      background:transparent;color:var(--accent);
+      border:2px solid var(--accent)
+    }
+    .card{
+      background:var(--card);padding:18px;border-radius:12px;
+      box-shadow:0 6px 18px rgba(11,18,32,0.04)
+    }
+    .how{max-width:1100px;margin:24px auto;
+      display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .how .item{padding:16px;border-radius:12px}
+    .upload label{display:block;font-weight:700;margin:8px 0 6px}
+    input,textarea{
+      width:100%;padding:10px;border-radius:8px;
+      border:1px solid #e6eef0
+    }
+    textarea{min-height:90px}
+    .preview{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+      gap:12px
+    }
+    .tile{
+      background:#fffefb;padding:12px;border-radius:12px;
+      border:1px solid rgba(43,147,72,0.1)
+    }
+    .tile img{
+      width:100%;height:140px;object-fit:cover;border-radius:8px
+    }
+    footer{
+      max-width:1100px;margin:28px auto;
+      padding:18px;text-align:center;color:var(--muted)
+    }
+    .note{font-size:13px;color:var(--muted)}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .how{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">GW</div>
+      <div>
+        <div style="font-weight:800">GreenWing </div>
+        <div style="font-size:13px;color:var(--muted)">Texnologiya hám tábiyat birliginde</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">Haqqinda</a>
+      <a href="#how">Qanday isleydi</a>
+      <a href="#upload">Satiw</a>
+      <a href="#contact">Baylanis</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div>
+        <h1>Texnologiya hám tábiyat únlesligi - shıǵındını imkaniyatqa aylandıramız</h1>
+        <p>GreenWing  qızlardı qayta islew, dóretiwshilik jumıslar hám dáramat alıw arqalı qorshaǵan ortalıqtı qorǵawǵa xoshametleydi.</p>
+        <div class="cta">
+          <button class="btn" onclick="scrollToSection('upload')">Basla - ónimdi júklew</button>
+          <button class="btn secondary" onclick="window.location='#how'">Qanday isleydi</button>
+        </div>
+      </div>
+      <aside class="card">
+        <h3>Biziń maqsetimiz</h3>
+        <p class="note">Hár jılı millionlaǵan tonna shıǵındı qorshaǵan ortalıqqa zıyan jetkeredi. Biz texnologiyadan juwapkershilik penen paydalanıp, shıǵındını ekonomikalıq imkaniyatqa aylandıramız..</p>
+      </aside>
+    </section>
+
+    <section id="how" class="how">
+      <div class="item card">
+        <h3>1.Jıyna hám tayarla</h3>
+        <p class="note">Qayta islew ushin materiallardı toplań..</p>
+      </div>
+      <div class="item card">
+        <h3>2. Júkleń hám dizim jaratıń</h3>
+        <p class="note">Óniminizdi júkleń - súwret, at, baha hám tarif kirgiziń.</p>
+      </div>
+      <div class="item card">
+        <h3>3. Óniminiz satılganda dáramat alıń.</h3>
+        <p class="note">Óniminiz satılganda dáramat alıń..</p>
+      </div>
+    </section>
+
+    <section id="upload" class="card upload" style="max-width:1100px;margin:24px auto">
+      <h3>Ónimdi júklew</h3>
+      <label for="title">Ónimdi ati</label>
+      <input id="title" type="text" placeholder="Masalan: Plastik gul qop">
+      <label for="price">bahasi (UZS)</label>
+      <input id="price" type="number" placeholder="200000">
+      <label for="desc">Qısqasha táriyp</label>
+      <textarea id="desc" placeholder="Qısqasha táriyp..."></textarea>
+      <label for="img">Súwret (jergilikli fayl yamasa URL)</label>
+      <input id="img" type="file" accept="image/*">
+      <div style="display:flex;gap:10px;margin-top:12px">
+        <button class="btn" onclick="createListing()">Dizim jaratiw</button>
+        <button class="btn secondary" onclick="clearForm()">TAzalaw</button>
+      </div>
+      <p class="note">Ónimler brauzerde saqlanadi (localStorage). Real sistema ushın server kerek</p>
+    </section>
+
+    <section class="card" style="max-width:1100px;margin:24px auto">
+      <h3>Mahsulotlar galereyasi</h3>
+      <div id="gallery" class="preview"></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="card" style="max-width:1100px;margin:0 auto;padding:16px">
+      <strong>GreenWing</strong>
+      <p class="note">Telegram bot: @GreenWingBot • Email: hello@Greenwing.uz</p>
+      <p class="note">&copy; 2025 GreenWing . Barlıq huqıqlar qorǵalǵan</p>
+    </div>
+  </footer>
+
+  <script>
+    const gallery = document.getElementById('gallery');
+    const imgInput = document.getElementById('img');
+
+    function loadListings(){
+      const demo = [
+        {title:'Plastikten gúl qap', price:20000, description:'Qayta islengen plastikten islengen ekologiyalıq gúl qap.', image:'https://www.wrappersmanila.com/cdn/shop/files/IMG_1454.jpg?v=1710864609&width=1445'},
+        {title:'Aǵashdan shıraylı Shamdon', price:15000, description:'tábiyiy aǵashtan islengen shamshıraq, interer ushın', image:'https://www.manmadewoods.com/cdn/shop/products/image_c3560d08-8bda-4a51-b558-8b68ecad1b6b_700x700.jpg?v=1656876037'},
+        {title:'Qaǵazdan bezew qutısı', price:50000, description:'Qayta islengen kartonnan islengen dekorativ quti.', image:'https://trulyhandpicked.com/wp-content/uploads/2019/02/paper-flower-crafts-nobiggie-1550129883ng4k8.jpg'}
+      ];
+      const data = JSON.parse(localStorage.getItem('yq_listings') || '[]');
+      const all = [...demo, ...data];
+      gallery.innerHTML = '';
+      all.forEach((item, idx)=>{
+        const el = document.createElement('div');
+        el.className='tile';
+        el.innerHTML = `
+          <img src=\"${item.image}\" alt=\"${item.title}\">
+          <h4>${item.title}</h4>
+          <div class='note'>${item.description}</div>
+          <div style='margin-top:8px;display:flex;justify-content:space-between;align-items:center'>
+            <strong>${Number(item.price).toLocaleString('uz-UZ')} UZS</strong>
+            <button class='btn secondary' style='padding:6px 8px;font-size:13px' onclick='removeListing(${idx})'>O'chirish</button>
+          </div>
+        `;
+        gallery.appendChild(el);
+      });
+    }
+
+    function createListing(){
+      const title = document.getElementById('title').value.trim();
+      const price = document.getElementById('price').value;
+      const desc = document.getElementById('desc').value.trim();
+      if(!title || !price){alert('Nom va narx kiriting.');return;}
+      const reader = new FileReader();
+      const file = imgInput.files[0];
+      if(file){
+        reader.onload = e => saveListing({title, price, description:desc, image:e.target.result});
+        reader.readAsDataURL(file);
+      } else {
+        saveListing({title, price, description:desc, image:''});
+      }
+    }
+
+    function saveListing(item){
+      const data = JSON.parse(localStorage.getItem('yq_listings') || '[]');
+      data.unshift(item);
+      localStorage.setItem('yq_listings', JSON.stringify(data));
+      clearForm(); loadListings();
+    }
+
+    function removeListing(idx){
+      const data = JSON.parse(localStorage.getItem('yq_listings') || '[]');
+      data.splice(idx,1);
+      localStorage.setItem('yq_listings', JSON.stringify(data));
+      loadListings();
+    }
+
+    function clearForm(){
+      document.getElementById('title').value='';
+      document.getElementById('price').value='';
+      document.getElementById('desc').value='';
+      imgInput.value='';
+    }
+
+    function scrollToSection(id){
+      document.getElementById(id).scrollIntoView({behavior:'smooth'});
+    }
+
+    document.addEventListener('DOMContentLoaded', loadListings);
+  </script>
+</body>
+</html>
